@@ -6,12 +6,12 @@ This project is proposed to develop an automated system for Victa Towers (Pvt) L
 
 
 ###Supervisors 
-Dr.Janaka Alawathugoda 
-Dr.Prasanga Mantilake 
-Mr.Niranjan Wijesinghe 
+- Dr.Janaka Alawathugoda 
+- Dr.Prasanga Mantilake 
+- Mr.Neranjan Wijesinghe 
 
 ### Development Team 
-Mr.PGAP Gallage 
-Mr.KHSP Kodagoda 
-Mr.WMLP Wijesinghe
-Mr.KPCDB Jayaweera 
+- Mr.PGAP Gallage 
+- Mr.KHSP Kodagoda 
+- Mr.WMLP Wijesinghe
+- Mr.KPCDB Jayaweera 
